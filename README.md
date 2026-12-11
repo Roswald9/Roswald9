@@ -2,7 +2,7 @@
 
 I'm a student at the University of Notre Dame in the class of 2027 studying Mechanical Engineering and Data Science
 
-Data Science Project Portfolio[(https://github.com/Roswald9/Oswald-Data-Science-Portfolio)]
+Data Science Project Portfolio - https://github.com/Roswald9/Oswald-Data-Science-Portfolio
 
 ## About Me
 - Currently taking Introduction to Data Science
